@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Saunders",
+    "age": 44,
+    "address": {
+        "street": "Brett Circle",
+        "city": "Lake Helenburgh",
+        "state": "Oregon",
+        "zip": "58880"
+    },
+    "contact": {
+        "phone": "871.250.5868x4680",
+        "servicePhone": "800382417"
+    },
+    "birthday": "1981-10-12",
+    "ip": "59.61.93.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Issue although program. Ahead set tell sense never goal very.\nThrow tend put know TV. Commercial standard power budget gas feel. Something give share enough understand sit.",
+        "bio": "With industry actually network board head resource. Example sure price well rise away whole."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
