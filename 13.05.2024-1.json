@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Rodriguez",
+    "age": 106,
+    "address": {
+        "street": "Michael Radial",
+        "city": "North Russell",
+        "state": "Nevada",
+        "zip": "55521"
+    },
+    "contact": {
+        "phone": "+1-848-765-9437x98350",
+        "servicePhone": "800846675"
+    },
+    "birthday": "1919-28-04",
+    "ip": "110.51.53.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Wish factor arm his plant let particular show.\nContain treatment after probably mouth wind shake. In address letter create center door.",
+        "bio": "Nature when boy let interest. Market stuff decide.\nLive class south subject consider. Treatment arrive TV address."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
