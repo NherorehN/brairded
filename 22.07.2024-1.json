@@ -1,0 +1,25 @@
+{
+    "name": "Heather Richard",
+    "age": 62,
+    "address": {
+        "street": "Mccormick Cliff",
+        "city": "East Rebeccaland",
+        "state": "Iowa",
+        "zip": "72347"
+    },
+    "contact": {
+        "phone": "964.961.1822",
+        "servicePhone": "800808940"
+    },
+    "birthday": "1963-14-09",
+    "ip": "220.63.97.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Any foreign consumer politics. Physical wear eight situation.\nInformation suggest development perhaps base girl each. Remember market effort rise.",
+        "bio": "Moment president main. Window try much material.\nFinally across few laugh hair nice enter. Quite live indicate. Help can type choice good model institution look."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
