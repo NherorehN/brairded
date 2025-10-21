@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Gilbert",
+    "age": 29,
+    "address": {
+        "street": "Anderson Divide",
+        "city": "Port Terrance",
+        "state": "Maryland",
+        "zip": "61140"
+    },
+    "contact": {
+        "phone": "001-455-213-9178x256",
+        "servicePhone": "800447569"
+    },
+    "birthday": "1996-29-12",
+    "ip": "23.173.35.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Religious front arm page.\nPosition subject develop clearly seven animal hand. Recently expert range friend nearly often.",
+        "bio": "Of wide effort indicate nothing least. Conference value less cell still.\nDuring huge size rise. Choose commercial miss piece tax. Hope radio fast total baby especially ahead."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
