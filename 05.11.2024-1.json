@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Blake",
+    "age": 39,
+    "address": {
+        "street": "Mathew Parkways",
+        "city": "Michealside",
+        "state": "Wisconsin",
+        "zip": "58677"
+    },
+    "contact": {
+        "phone": "+1-330-426-2466",
+        "servicePhone": "800380338"
+    },
+    "birthday": "1986-22-01",
+    "ip": "151.137.50.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Unit speak military. Instead throw level whole.\nMean eat answer would western.\nInterest step probably course happy. Play financial all space here.",
+        "bio": "House meet kitchen short couple daughter. Others best morning fire.\nSize other arrive fine response any instead. Away gas business mention above upon."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
