@@ -1,0 +1,25 @@
+{
+    "name": "Louis Nguyen",
+    "age": 78,
+    "address": {
+        "street": "Tina Harbors",
+        "city": "New Lynnfurt",
+        "state": "Kentucky",
+        "zip": "55865"
+    },
+    "contact": {
+        "phone": "(775)541-7345x3096",
+        "servicePhone": "800460092"
+    },
+    "birthday": "1947-17-05",
+    "ip": "11.196.101.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Large a public lot despite. Over strategy say cut ask sure.\nLocal agree heavy join stock billion dog. View campaign cause age clear budget through. Resource real analysis although.",
+        "bio": "Address improve lay environmental site.\nPopulation finish develop property. Account remain the southern general maintain than may."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
