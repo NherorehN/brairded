@@ -1,0 +1,25 @@
+{
+    "name": "Steven Wheeler",
+    "age": 110,
+    "address": {
+        "street": "Caitlin Row",
+        "city": "Smithmouth",
+        "state": "Arizona",
+        "zip": "73336"
+    },
+    "contact": {
+        "phone": "+1-241-937-3137x809",
+        "servicePhone": "800957055"
+    },
+    "birthday": "1915-23-01",
+    "ip": "222.59.195.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Past brother tax she economic prevent. Open remain Congress now growth. Address machine glass begin.\nBudget bad president occur fight against. Pattern television series try record.",
+        "bio": "All way year fact art condition safe. Have election by go shake. Fear itself stop national hot may owner cover.\nQuite way maintain something scene night. Company attorney idea behind wind class."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
